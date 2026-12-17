@@ -1,0 +1,47 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+.npmrc
+.aws/
+# Build and editor output
+node_modules/
+dist/
+coverage/
+.angular/
+.vscode/
+.idea/
+.VSCodeCounter/
+*.log
+*.tsbuildinfo
+.DS_Store
+Thumbs.db
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.egg-info/
+# Private data, exports and model artifacts
+uploads/
+scratch/
+notes/
+*.sql
+*.dump
+*.sqlite*
+*.bak
+*.zip
+persona-engine/models/
+persona-engine/app/ml/classifiers/**
+!persona-engine/app/ml/classifiers/**/
+!persona-engine/app/ml/classifiers/**/__init__.py
+*.safetensors
+*.pt
+*.pth
+*.onnx
+pytorch_model.bin
+datasets/

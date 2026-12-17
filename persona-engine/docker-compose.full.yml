@@ -1,0 +1,40 @@
+services:
+  api:
+    build: .
+    environment:
+      - TESTING=True
+      - SQLALCHEMY_DATABASE_URI=${SQLALCHEMY_DATABASE_URI:?Set SQLALCHEMY_DATABASE_URI}
+      - REDIS_HOST=redis
+      - REDIS_PORT=6379
+      - LOG_DIR=/codebase
+      - LOG_FILE=fastapi_app.log
+      - MODEL_BASE_DIR=/codebase/app/ml/classifiers
+      - NVIDIA_VISIBLE_DEVICES=all
+      - NVIDIA_DRIVER_CAPABILITIES=compute,utility
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    depends_on:
+      - db
+      - redis
+    ports: ["127.0.0.1:8000:8000"]
+    volumes:
+      - ./models/classifiers:/codebase/app/ml/classifiers
+
+  db:
+    image: postgres:15
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD}
+      POSTGRES_DB: diarydawndb
+    volumes: [pgdata:/var/lib/postgresql/data]
+
+  redis:
+    image: redis:7
+
+volumes:
+  pgdata:

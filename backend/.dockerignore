@@ -1,0 +1,17 @@
+.git
+.env*
+**/.env*
+**/node_modules
+node_modules
+dist
+**/dist
+uploads
+models
+app/ml/classifiers
+*.log
+.venv
+**/__pycache__
+**/*.pem
+**/*.key
+**/*.safetensors
+**/*.bin
