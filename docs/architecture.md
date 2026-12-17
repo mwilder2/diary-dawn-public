@@ -1,6 +1,6 @@
 # Architecture and ownership
 
-[Project overview](../README.md) ? [Request sequences](request-lifecycle.md)
+[Project overview](../README.md) - [Request sequences](request-lifecycle.md)
 
 The service boundary follows the work. NestJS owns journal operations and the client-facing contract. Python owns model execution. Both know the PostgreSQL schema, so changes to physical column names and relationships require coordination.
 
