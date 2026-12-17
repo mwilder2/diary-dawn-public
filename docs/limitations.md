@@ -1,6 +1,6 @@
 # Limitations and restoration priorities
 
-[Project overview](../README.md) ? [Request lifecycles](request-lifecycle.md)
+[Project overview](../README.md) - [Request lifecycles](request-lifecycle.md)
 
 **Keep this snapshot offline and use synthetic records.** The following findings come from source inspection. Publication cleanup removed private material without attempting a production security retrofit.
 
