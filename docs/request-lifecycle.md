@@ -1,6 +1,6 @@
 # Request lifecycles
 
-[Architecture](architecture.md) ? [Channel constants](../persona-engine/app/messaging/topics.py) ? [Publisher](../persona-engine/app/messaging/publisher.py)
+[Architecture](architecture.md) - [Channel constants](../persona-engine/app/messaging/topics.py) - [Publisher](../persona-engine/app/messaging/publisher.py)
 
 ## Guest text
 
