@@ -1,6 +1,6 @@
 # Guided source review
 
-[Overview](../README.md) ? [Data model](data-model.md) ? [Inference](machine-learning.md)
+[Overview](../README.md) - [Data model](data-model.md) - [Inference](machine-learning.md)
 
 Follow a synthetic gratitude entry from request validation to a displayed classification. The final two stops examine the identity and presentation layers separately.
 
