@@ -1,6 +1,6 @@
 # Classification methodology
 
-[Project overview](../README.md) ? [Dispatcher and checkpoint names](../persona-engine/app/ml/commands.py) ? [Shared implementation](../persona-engine/app/ml/voting_systems/common.py)
+[Project overview](../README.md) - [Dispatcher and checkpoint names](../persona-engine/app/ml/commands.py) - [Shared implementation](../persona-engine/app/ml/voting_systems/common.py)
 
 ## What the source implements
 
