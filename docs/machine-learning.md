@@ -50,7 +50,7 @@ The [dictionary](../backend/src/book/services/superPowers.json) converts the win
 
 ## Historical model development
 
-The developer recalls roughly 12?18 months of dataset preparation and training using approximately 50 million words of public text. The reported process included cleaning, category seed phrases, semantic representations, cosine-similarity filtering, clustering, reduction, category-specific JSON datasets and fine-tuning sixteen DistilBERT classifiers. Variants explored sensitivity to individual terms and broader sentence context.
+The developer recalls roughly 12-18 months of dataset preparation and training using approximately 50 million words of public text. The reported process included cleaning, category seed phrases, semantic representations, cosine-similarity filtering, clustering, reduction, category-specific JSON datasets and fine-tuning sixteen DistilBERT classifiers. Variants explored sensitivity to individual terms and broader sentence context.
 
 The names in the dispatcher support the four variant families. Those names do not establish checkpoint contents. The inference code uses Hugging Face automatic sequence classifiers and does not compute TF-IDF, POS or FastText features at runtime. Training scripts, corpora, evaluation splits and metrics are absent. Scientific validity and predictive performance remain unestablished.
 
