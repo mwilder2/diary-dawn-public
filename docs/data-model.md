@@ -1,6 +1,6 @@
 # Journal data model
 
-[Project overview](../README.md) ? [TypeORM page](../backend/src/page/entities/page.entity.ts) ? [SQLAlchemy models](../persona-engine/app/common/database/models)
+[Project overview](../README.md) - [TypeORM page](../backend/src/page/entities/page.entity.ts) - [SQLAlchemy models](../persona-engine/app/common/database/models)
 
 This diagram describes the intended domain relationships. The two ORMs disagree on some constraints, and the deployed schema is unavailable.
 
