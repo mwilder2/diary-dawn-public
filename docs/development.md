@@ -1,6 +1,6 @@
 # Development and artifact requirements
 
-[Overview](../README.md) ? [Known limitations](limitations.md)
+[Overview](../README.md) - [Known limitations](limitations.md)
 
 This is a source review guide. No dependency installation, build, migration, model inference or live deployment was validated for this snapshot. Use isolated, disposable resources and synthetic data only. Never start TypeORM against an existing database with synchronization enabled.
 
