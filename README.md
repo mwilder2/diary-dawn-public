@@ -2,7 +2,7 @@
 
 Diary Dawn is an experimental journal that turns structured entries into text classifications for personal reflection. It brings together an Angular client, a NestJS application server and a Python inference service.
 
-**Source portfolio ? Historical snapshot ? Synthetic data only**
+**Source portfolio - Historical snapshot - Synthetic data only**
 
 The source shows how a book becomes four classification results. Sixteen local transformer checkpoints are configured across four ensembles. Each ensemble averages class probabilities, then the application maps the winning label to a reader-facing description. A separate GPT-4 chat feature accepts questions.
 
